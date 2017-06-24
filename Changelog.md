@@ -1,7 +1,7 @@
 ## Build 45
-#### Date: 24 Jun 2017
+#### Release date: 24 Jun 2017
 #### Download: [latest build](https://tableplus.io/release/tableplus_latest.zip)
-#### Changelogs
+#### Changelogs:
 
  * Add connection tags
  * [Fix the bug: reconnect](https://github.com/TablePlus/TablePlus/issues/4)
