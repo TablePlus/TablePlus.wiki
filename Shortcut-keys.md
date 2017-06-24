@@ -5,6 +5,7 @@
 | ⌘ + Q | Quit app | Global |
 | ⌘ + S | Commit the changes | Workspace |
 | ⌘ + T | Open new tab | Workspace |
+| ⌘ + R | Reload workspace | Workspace |
 | ⌘ + Left Arrow | Navigate to left tab | Workspace |
 | ⌘ + Right Arrow | Navigate to right tab | Workspace |
 | ⌘ + D | Switch database | Workspace |
