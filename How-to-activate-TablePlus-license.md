@@ -26,4 +26,6 @@ With TablePlus license you can access full features and free update to the lates
 
 ![Happy-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/happy.png "Happy screen")
 
+[Getting started with TablePlus](https://github.com/TablePlus/TablePlus/wiki/Getting-started)
+
 If you have any question or want to discount for team purchase please send email to support@tableplus.io
