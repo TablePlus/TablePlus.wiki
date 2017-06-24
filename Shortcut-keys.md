@@ -8,7 +8,7 @@
 | ⌘ + Left Arrow | Navigate to left tab | Workspace |
 | ⌘ + Right Arrow | Navigate to right tab | Workspace |
 | ⌘ + D | Switch database | Workspace |
-| ⌘ + I | Indent SQL Code | Workspace - SQL Tab, SQL Viewer |
+| ⌘ + I or ⌃ + I | Indent selected SQL Code | Workspace - SQL Tab, SQL Viewer |
 | ⌘ + E | Execute SQL Code | Workspace - SQL Tab |
 | ⌘ + O | Open file SQL | Workspace - SQL Tab |
 | ⌘ + ⇧ + O | Open SQL file | Global |
