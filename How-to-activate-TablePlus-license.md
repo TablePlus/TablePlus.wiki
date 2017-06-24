@@ -1,4 +1,4 @@
-TablePlus is free and will be free forever but have some limitations:
+TablePlus is free and will be free forever but has some limitations:
 
 1. Can't create more than 4 connections
 2. Can't open more than 2 tabs
