@@ -13,3 +13,5 @@
 | ⌘ + O | Open file SQL | Workspace - SQL Tab |
 | ⌘ + ⇧ + O | Open SQL file | Global |
 | Tab | Move focus when edit table | Workspace |
+
+Request a Shortcut keys, please create a [issues](https://github.com/TablePlus/TablePlus/issues) 
