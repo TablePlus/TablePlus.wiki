@@ -7,3 +7,4 @@
  * [Fix the bug: reconnect](https://github.com/TablePlus/TablePlus/issues/4)
  * [Fix the bug: table message](https://github.com/TablePlus/TablePlus/issues/3)
  * [Enhancement: using default browser for update](https://github.com/TablePlus/TablePlus/issues/2)
+ * Improved performance and stability
