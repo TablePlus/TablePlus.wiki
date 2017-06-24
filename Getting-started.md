@@ -18,4 +18,8 @@ There are 3 options:
 
 ![Workspace-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/workspace.png "Workspace screen")
 
-See more about shortcut keys
+#### 3. SQL Query
+
+![SQL-Query-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/query.png "SQL Query screen")
+
+[See more about shortcut keys](https://github.com/TablePlus/TablePlus/wiki/Shortcut-keys)
