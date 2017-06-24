@@ -7,3 +7,5 @@ Welcome to the TablePlus wiki!
 [3. Shortcut keys](https://github.com/TablePlus/TablePlus/wiki/Shortcut-keys)
 
 [4. Road map](https://github.com/TablePlus/TablePlus/wiki/Road-map)
+
+[5. Release and changelogs](https://github.com/TablePlus/TablePlus/wiki/Changelog)
