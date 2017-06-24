@@ -1,7 +1,7 @@
 | Shortcut Key        | Description           | Scope  |
 | ------------- |:-------------:| -----:|
 | ⌘ + N | Open a connection | Global |
-| ⌘ + W | Close a tab/windows | Workspace |
+| ⌘ + W | Close a tab/window | Workspace |
 | ⌘ + Q | Quit app | Global |
 | ⌘ + S | Commit the changes | Workspace |
 | ⌘ + T | Open new tab | Workspace |
@@ -11,5 +11,5 @@
 | ⌘ + I | Indent SQL Code | Workspace - SQL Tab, SQL Viewer |
 | ⌘ + E | Execute SQL Code | Workspace - SQL Tab |
 | ⌘ + O | Open file SQL | Workspace - SQL Tab |
-| ⌘ + ⇧ + O | Open SQL File | Global |
+| ⌘ + ⇧ + O | Open SQL file | Global |
 | Tab | Move focus when edit table | Workspace |
