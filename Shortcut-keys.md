@@ -1,5 +1,5 @@
 | Shortcut Key        | Description           | Scope  |
-| ------------- |:-------------:| -----:|
+| ------------- |-------------| -----|
 | ⌘ + N | Open a connection | Global |
 | ⌘ + W | Close a tab/window | Workspace |
 | ⌘ + Q | Quit app | Global |
