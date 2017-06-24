@@ -6,9 +6,9 @@ On welcome screen click on "New connection...", fill the info
 
 ![Connection-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/connection.png "Connection screen")
 
-Current we supported: PostgreSQL, MySQL, MariaDB (beta), Redshift... and Oracle is coming soon.
-There are 3 options:
+Current we supported: PostgreSQL, MySQL (beta), MariaDB (beta), Redshift... and Oracle is coming soon.
 
+There are 3 options:
 * Over SSH: using SSH Tunneling to connect to database (click here to learn more about SSH Tunneling).
 * Save the connection: save to disk
 * Test the connection: test the connection, if there are any errors TablePlus will mark it by red color. 
