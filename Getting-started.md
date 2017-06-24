@@ -13,3 +13,8 @@ There are 3 options:
 * Save the connection: save to disk
 * Test the connection: test the connection, if there are any errors TablePlus will mark it by red color. 
 * Connection: Connection to the database.
+
+2. Working with Workspace
+![Workspace-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/workspace.png "Workspace screen")
+
+See more about shortcut keys
