@@ -1,7 +1,7 @@
 We believe that beautiful product can make developers happy and satisfied, we want you to be happy coding everyday.
 TablePlus is beautiful and and easy to use.
 
-1. Create a Connection
+#### 1. Create a Connection
 On welcome screen click on "New connection...", fill the info
 
 ![Connection-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/connection.png "Connection screen")
@@ -14,7 +14,8 @@ There are 3 options:
 * Test the connection: test the connection, if there are any errors TablePlus will mark it by red color. 
 * Connection: Connection to the database.
 
-2. Working with Workspace
+#### 2. Working with Workspace
+
 ![Workspace-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/workspace.png "Workspace screen")
 
 See more about shortcut keys
