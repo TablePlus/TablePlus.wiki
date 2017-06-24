@@ -5,7 +5,7 @@ TablePlus is free and will be free forever but have some limitations:
 3. Can't use cloud base service
 4. Can't change app theme
 
-With TablePlus license you can access full features and free update to the latest version. If you consider to purchase a license here is the steps:
+With TablePlus license you can access full features and free update to the latest version. If you consider purchasing a license, here is the steps:
 
 1. Click on Cloud in Welcome screen and register an account (you can skip if you already have an account) or login with existed account. Current we support login via Github, Bitbucket, Google and Email.
 2. After sign in you will see the upgrade button. Click on the button it will navigate to purchase page
