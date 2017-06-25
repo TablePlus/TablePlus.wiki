@@ -12,8 +12,6 @@ So how it dangerous? TBH the connection is still on your machine, and you need t
 
 Let's reproduce the issues:
 
-You can download some tool like:
-
 Step 1: Using ssh feature in PSEquel or SequelPro to create a tunneling to connect to server.
 
 Step 2: open terminal and type `ps aux | grep ssh` you will see the tunneling like 
@@ -29,3 +27,7 @@ Open TablePlus and input the server info, do not using `Over SSH`
 In database port, enter the port showed in ssh tunneling. In my case it is `49205`
 
 Hit, connect button, yay conencted success. The ssh is still there until you kill it or the internet was disconnect.
+
+How do I know if a tool is using open ssh: simple type `ps aux | grep ssh` when you are using that tool to connect to server with ssh mode.
+
+Aware that, TablePlus has been implement it own ssh lib with (https://libssh.org) and secure the port. That's why you can see the ssh tunneling in terminal. Because TablePlus implement it own so it can control number of connection though the ssh. TablePlus only accept the connect by the app and disallow connect out side the app.
