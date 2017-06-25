@@ -12,11 +12,15 @@ So how it dangerous? TBH the connection is still on your machine, and you need t
 
 Let's reproduce the issues:
 
-You can download some tool like: 
+You can download some tool like:
+
 Step 1: Using ssh feature in PSEquel or SequelPro to create a tunneling to connect to server.
+
 Step 2: open terminal and type `ps aux | grep ssh` you will see the tunneling like 
 `/usr/bin/ssh root@<the server ip> -vNL 49205:localhost:5432 -p 22 -o ExitOnForwardFailure=yes -o ConnectTimeout=30 -o TCPKeepAlive=no -o ServerAliveInterval=60`
+
 Step 3: force quit the app (using command + option + esc).
+
 Step 4: Type `ps aux | grep ssh` again and you can see the ssh still there.
 
 So what's problem. Let's connect to the server using the tunneling:
