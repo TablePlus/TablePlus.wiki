@@ -24,3 +24,4 @@ There are 3 options:
 ![SQL-Query-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/query.png "SQL Query screen")
 
 [See more about shortcut keys](https://github.com/TablePlus/TablePlus/wiki/Shortcut-keys)
+[Download the latest version](https://tableplus.io/)
