@@ -14,6 +14,7 @@
 | ⌘ + O | Open file SQL | Workspace - SQL Tab |
 | ⌘ + ⇧ + O | Open SQL file | Global |
 | ⌘ + , | Open Preference | Global |
+| ⌥ + click on field | Open Quick edit Menu | Workspace - data table |
 | Tab | Move focus when edit table | Workspace |
 
 Request a Shortcut keys, please create an [issues](https://github.com/TablePlus/TablePlus/issues) 
