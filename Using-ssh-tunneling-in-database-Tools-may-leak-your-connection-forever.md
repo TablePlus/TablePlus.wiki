@@ -26,7 +26,7 @@ So what's problem. Let's connect to the server using the tunneling:
 Open TablePlus and input the server info, do not using `Over SSH`
 In database port, enter the port showed in ssh tunneling. In my case it is `49205`
 
-Hit, connect button, yay conencted success. The ssh is still there until you kill it or the internet was disconnect.
+Hit, connect button, yay connect success. The ssh is still there until you kill it or the internet was disconnect.
 
 How do I know if a tool is using open ssh: simple type `ps aux | grep ssh` when you are using that tool to connect to server with ssh mode.
 
