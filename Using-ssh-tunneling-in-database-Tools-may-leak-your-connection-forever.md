@@ -30,4 +30,4 @@ Hit, connect button, yay connect success. The ssh is still there until you kill 
 
 How do I know if a tool is using open ssh: simple type `ps aux | grep ssh` when you are using a database tool and connect to server with ssh mode.
 
-Aware that, TablePlus has been implement it own ssh lib with (https://libssh.org) and secure the port. That's why you can see the ssh tunneling in terminal. Because TablePlus implement it own so it can control number of connection though the ssh. TablePlus only accept the connect by the app and disallow connect out side the app.
+Aware that, TablePlus has been implement it own ssh lib with (https://libssh.org) and secure the port. That's why you can't see the ssh tunneling in terminal. Because TablePlus implement it own so it can control number of connection though the ssh. TablePlus only accept the connect by the app and disallow connect out side the app.
