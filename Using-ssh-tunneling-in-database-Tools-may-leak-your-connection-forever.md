@@ -1,4 +1,4 @@
-Recently, when we develop TablePlus, we have research about SSH tunneling technology. When we testing with database tools which supported ssh tunneling, we discover that your connection maybe leak until you disconnection from internet or shutdown your machine.
+Recently, We develop TablePlus, we researched SSH tunneling technology. We testing with database tools which are supporting ssh tunneling, we discover that your connection maybe leak until you disconnection from internet or shutdown your machine.
 
 The leak caused by using open ssh create a tunneling. To understood what's ssh tunneling and why we need it when connection to remote database. See the diagram bellow.
 
