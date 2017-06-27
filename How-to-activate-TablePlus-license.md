@@ -11,7 +11,7 @@ With TablePlus license you can access full features and free update to the lates
  
 Click on Cloud in Welcome screen and register an account (skip if you already have an account) or login with existing account. Currently, TablePlus are supporting login via: Github, Bitbucket, Google and Email.
 
-![Cloud-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/cloud-service.png "Cloud screen")
+![Cloud-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/signup.png "Cloud screen")
 
 ## 2. Upgrade account license
 
