@@ -1,4 +1,14 @@
 ## Build 45
+#### Release date: 28 Jun 2017
+#### Download: [latest build](https://tableplus.io/release/tableplus_latest.zip)
+#### Changelogs:
+
+ * Change database icons
+ * Add support config multi lines and change font size
+ * Support self-update
+ * Improved performance and stability
+
+## Build 45
 #### Release date: 24 Jun 2017
 #### Download: [latest build](https://tableplus.io/release/tableplus_latest.zip)
 #### Changelogs:
