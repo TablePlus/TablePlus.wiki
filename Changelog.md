@@ -1,6 +1,7 @@
-## Build 45
+#### Download latest version: [latest build](https://tableplus.io/release/tableplus_latest.zip)
+
+## Build 46
 #### Release date: 28 Jun 2017
-#### Download: [latest build](https://tableplus.io/release/tableplus_latest.zip)
 #### Changelogs:
 
  * Change database icons
@@ -10,7 +11,6 @@
 
 ## Build 45
 #### Release date: 24 Jun 2017
-#### Download: [latest build](https://tableplus.io/release/tableplus_latest.zip)
 #### Changelogs:
 
  * Add connection tags
