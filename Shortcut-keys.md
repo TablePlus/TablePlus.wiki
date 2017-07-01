@@ -17,4 +17,4 @@
 | ⌥ + click on field | Open Quick edit Menu | Workspace - Table Data |
 | Tab | Move focus while editing | Workspace - Table Data |
 
-Request a Shortcut keys, please create an [issues](https://github.com/TablePlus/TablePlus/issues) 
+Request a shortcut key, please create an [issues](https://github.com/TablePlus/TablePlus/issues) 
