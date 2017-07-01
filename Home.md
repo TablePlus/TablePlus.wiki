@@ -8,4 +8,4 @@ Welcome to the TablePlus wiki!
 
 [4. Road map](https://github.com/TablePlus/TablePlus/wiki/Road-map)
 
-[5. Release and changelogs](https://github.com/TablePlus/TablePlus/wiki/Changelog)
+[5. Release and changelogs](https://github.com/TablePlus/TablePlus/wiki/Changelogs)
