@@ -1,5 +1,13 @@
 #### Download latest version: [latest build](https://tableplus.io/release/tableplus_latest.zip)
 
+## Build 47
+#### Release date: 1 Jul 2017
+#### Changelogs:
+
+ * Supported TLS
+ * Supported open views in database
+ * Bugs fixed and improved performance and stability
+
 ## Build 46
 #### Release date: 28 Jun 2017
 #### Changelogs:
