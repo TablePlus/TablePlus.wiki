@@ -1,41 +1,41 @@
-TablePlus is free and will be free forever but has some limitations:
+TablePlus is free and will be free forever but the free version has some limitations:
 
-1. Can't create more than 4 connections
-2. Can't open more than 2 tabs
-3. Can't use cloud base service
-4. Can't change app theme
+1. Users can't create more than 4 connections.
+2. Users can't open more than 2 tabs.
+3. Users can't use cloud-based service.
+4. Users can't change the app theme.
 
-With TablePlus license you can access full features and free update to the latest version. If you consider purchasing a license, here is the steps:
+With TablePlus License, you can get access to all features and can update to the latest version for free. If you consider purchasing a license, here are the steps:
 
 ## 1. Signup/Login
  
-Click on Cloud in Welcome screen and register an account (skip if you already have an account) or login with existing account. Currently, TablePlus are supporting login via: Github, Bitbucket, Google and Email.
+Click on Cloud on the Welcome screen and register an account (skip if you already have an account) or login with existing account. Currently, TablePlus supports login via Github, Bitbucket, Google and Email.
 
 ![Cloud-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/signup.png "Cloud screen")
 
 ## 2. Upgrade account license
 
-After sign in, you will see the upgrade button. Click on the button, it will navigate to purchase page
+After signing in, you will see the upgrade button. Click on the button to go to the purchase page
 ![Upgrade-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/cloud.png "Upgrade screen")
 
 ## 3. Make an order
 
-Fill the info and click Preview your Order. The license will be associated with your email, there are no license key, if you want to change the license email in the future, please email to: support@tableplus.io we will change it for you.
+Fill in the info and click Preview your Order. The license will be associated with your email address. No license key is needed. If you want to change the licensed email in the future, please email your request to support@tableplus.io.
 
 ![Order-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/order.png "Order screen")
 
-## 4. Pay the other
+## 4. Pay for your order
 
-Pay the order with Paypal. Paypal is one of greatest platform for payment. Click on button `Paypal Checkout` bellow the order
+Currently we only accept payment via Paypal. Paypal is one of greatest platform for payment. You can pay without creating a Paypal account. Click on button `Paypal Checkout` below the order. 
 
 ![Preview-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/preview.png "Preview screen")
 
 ## 5. Happy coding
 
-Restart the app and you can access full feature of TablePlus.
+Restart the app and you can access the full features of TablePlus.
 
 ![Happy-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/happy.png "Happy screen")
 
 #### [Getting started with TablePlus](https://github.com/TablePlus/TablePlus/wiki/Getting-started)
 
-If you have any question or want to discount for team purchase please send email to support@tableplus.io
+If you have any question or want to discuss discount for team, please send an email to support@tableplus.io
