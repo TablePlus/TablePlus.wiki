@@ -13,7 +13,7 @@ There are 3 options:
 * Over SSH: using SSH Tunneling to connect to database [learn more](https://medium.com/@huyphams/how-using-ssh-tunneling-in-database-tools-might-leak-your-connection-forever-c6d48ff18746).
 * Save the connection: save to disk
 * Test the connection: test the connection, if there are any errors TablePlus will mark it by red color. 
-* Connection: Connection to the database.
+* Connect: Connect to the database.
 
 ## 2. Working with Workspace
 
