@@ -4,7 +4,7 @@
 | ⌘ + W | Close a tab/window | Workspace |
 | ⌘ + Q | Quit app | Global |
 | ⌘ + S | Commit the changes | Workspace |
-| ⌘ + T | Open new tab | Workspace |
+| ⌘ + T | Open a new tab | Workspace |
 | ⌘ + R | Reload workspace | Workspace |
 | ⌘ + Left Arrow | Navigate to left tab | Workspace |
 | ⌘ + Right Arrow | Navigate to right tab | Workspace |
@@ -15,6 +15,6 @@
 | ⌘ + ⇧ + O | Open SQL file | Global |
 | ⌘ + , | Open Preference | Global |
 | ⌥ + click on field | Open Quick edit Menu | Workspace - Table Data |
-| Tab | Move focus when edit table | Workspace - Table Data |
+| Tab | Move focus while editing | Workspace - Table Data |
 
 Request a Shortcut keys, please create an [issues](https://github.com/TablePlus/TablePlus/issues) 
