@@ -6,7 +6,7 @@
 
  * Supported TLS
  * Supported open views in database
- * Bugs fixed and improved performance and stability
+ * Bugs fixed, improved performance and stability
 
 ## Build 46
 #### Release date: 28 Jun 2017
