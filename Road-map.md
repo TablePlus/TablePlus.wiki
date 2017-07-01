@@ -1,6 +1,8 @@
-TablePlus will release many features in the futures, team will focus to:
+TablePlus will release many features in the futures, but team will focus on:
 
-1. Create more driver for more database.
-2. Rebuild SQL auto suggestion base on user behaviors.
-3. Create TablePlus version for Windows.
-4. TablePlus plugin, this feature will be opened for all developers, with plugin we can use database data directly to export charts, fill dummies data, process data...
+1. Creating more driver for more database.
+2. Rebuilding SQL auto suggestion based on user behaviors.
+3. Creating TablePlus version for Windows.
+4. Creating TablePlus plugin. This feature will be opened to all developers and allow them to use database data directly to export charts, fill dummies data, process data...
+
+We will release a new update every week with bugs fixed and new features.
