@@ -3,11 +3,11 @@ TablePlus is beautiful and and easy to use.
 
 ## 1. Create a Connection
 
-On welcome screen click on "New connection...", fill the info
+On the welcome screen click on "New connection...", fill in the info
 
 ![Connection-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/connection.png "Connection screen")
 
-Current we supported: PostgreSQL, MySQL (beta), MariaDB (beta), Redshift... and Oracle is coming soon.
+Current we support: PostgreSQL, MySQL (beta), MariaDB (beta), Redshift... and Oracle is coming soon.
 
 There are 3 options:
 * Over SSH: using SSH Tunneling to connect to database (click here to learn more about SSH Tunneling).
