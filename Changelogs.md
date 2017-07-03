@@ -1,4 +1,14 @@
-#### Download latest version: [latest build](https://tableplus.io/release/tableplus_latest.zip)
+#### Download latest version: [latest build](https://tableplus.io/)
+
+## Build 47
+#### Release date: 1 Jul 2017
+#### Changelogs:
+
+ * [MySQL] Supported change ordinal position
+ * [MySQL] Supported ENUM
+ * Add `Quick Look` feature to view largest text
+ * TablePlus is following [Apple Sandbox](https://developer.apple.com/library/content/documentation/Security/Conceptual/AppSandboxDesignGuide/AboutAppSandbox/AboutAppSandbox.html)
+ * Bugs fixed, improved performance and stability
 
 ## Build 47
 #### Release date: 1 Jul 2017
