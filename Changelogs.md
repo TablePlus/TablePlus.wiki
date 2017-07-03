@@ -5,7 +5,7 @@
 #### Changelogs:
 
  * [MySQL] Supported change ordinal position
- * [MySQL] Supported ENUM
+ * [MySQL] Supported ENUM data type
  * Add `Quick Look` feature on right-click menu on Row Data
  * TablePlus is following [Apple Sandbox](https://developer.apple.com/library/content/documentation/Security/Conceptual/AppSandboxDesignGuide/AboutAppSandbox/AboutAppSandbox.html)
  * Bugs fixed, improved performance and stability
