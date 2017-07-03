@@ -6,7 +6,7 @@
 
  * [MySQL] Supported change ordinal position
  * [MySQL] Supported ENUM
- * Add `Quick Look` feature to view largest text
+ * Add `Quick Look` feature on right-click menu on Row Data
  * TablePlus is following [Apple Sandbox](https://developer.apple.com/library/content/documentation/Security/Conceptual/AppSandboxDesignGuide/AboutAppSandbox/AboutAppSandbox.html)
  * Bugs fixed, improved performance and stability
 
