@@ -1,5 +1,12 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 49
+#### Release date: 1 Jul 2017
+#### Changelogs:
+
+ * **Fully support undo/redo when edit database, structure, indexes**
+ * Many bugs fixed, improved performance and stability
+
 ## Build 48
 #### Release date: 1 Jul 2017
 #### Changelogs:
