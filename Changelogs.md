@@ -4,9 +4,11 @@
 #### Release date: 8 Jul 2017
 #### Changelogs:
 
- * Support undo/redo when rename/change primary key
- * Fixed bugs crash on OSX El Capitan
- * Improved performance and stability
+* Support undo/redo when rename/change primary key
+* Fixed bugs crash on OS X El Capitan
+* Fixed bug order column
+* [MySQL] Fixed bug not show error message
+* Improved performance and stability
 
 ## Build 49
 #### Release date: 5 Jul 2017
