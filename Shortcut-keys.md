@@ -14,6 +14,8 @@
 | ⌘ + O | Open file SQL | Workspace - SQL Tab |
 | ⌘ + ⇧ + O | Open SQL file | Global |
 | ⌘ + , | Open Preference | Global |
+| ⌘ + Z | Undo | Workspace |
+| ⌘ + ⇧ + Z | Redo | Workspace |
 | ⌥ + click on field | Open Quick edit Menu | Workspace - Table Data |
 | Tab | Move focus while editing | Workspace - Table Data |
 
