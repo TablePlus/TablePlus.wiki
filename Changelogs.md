@@ -1,5 +1,12 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 51
+#### Release date: 10 Jul 2017
+#### Changelogs:
+
+* Fixed bug undo/redo when close tab
+* Improved performance and stability
+
 ## Build 50
 #### Release date: 8 Jul 2017
 #### Changelogs:
