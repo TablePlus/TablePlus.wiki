@@ -1,5 +1,13 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 53
+#### Release date: 10 Jul 2017
+#### Changelogs:
+
+* Supported switch schema
+* Supported open anything: cmd + p
+* Many bugs fixed, improved performance and stability
+
 ## Build 51
 #### Release date: 10 Jul 2017
 #### Changelogs:
