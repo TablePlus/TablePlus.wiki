@@ -16,6 +16,7 @@
 | ⌘ + , | Open Preference | Global |
 | ⌘ + Z | Undo | Workspace |
 | ⌘ + ⇧ + Z | Redo | Workspace |
+| ⌘ + P | Open anything | Workspace |
 | ⌥ + click on field | Open Quick edit Menu | Workspace - Table Data |
 | Tab | Move focus while editing | Workspace - Table Data |
 
