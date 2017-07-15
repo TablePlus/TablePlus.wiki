@@ -1,5 +1,16 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 54
+#### Release date: 14 Jul 2017
+#### Changelogs:
+
+* Fixed bug memory leak in SSH Framework
+* Fixed crash when get list of databases
+* Fixed bug create table
+* Improved create type statement Format
+* Improved open anything: cmd + p
+* Many other bugs fixed, improved performance and stability
+
 ## Build 53
 #### Release date: 10 Jul 2017
 #### Changelogs:
