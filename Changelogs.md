@@ -1,5 +1,14 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 55
+#### Release date: 19 Jul 2017
+#### Changelogs:
+
+* Add support export JSON, copy as JSON
+* Improved open anything: add placeholder
+* Many other bugs fixed, improved performance and stability
+This is the latest release before big update, stay tuned 😁
+
 ## Build 54
 #### Release date: 14 Jul 2017
 #### Changelogs:
@@ -12,7 +21,7 @@
 * Many other bugs fixed, improved performance and stability
 
 ## Build 53
-#### Release date: 10 Jul 2017
+#### Release date: 12 Jul 2017
 #### Changelogs:
 
 * Supported switch schema
@@ -44,7 +53,7 @@
  * Many bugs fixed, improved performance and stability
 
 ## Build 48
-#### Release date: 1 Jul 2017
+#### Release date: 3 Jul 2017
 #### Changelogs:
 
  * [MySQL] Supported change ordinal position
