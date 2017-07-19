@@ -7,7 +7,8 @@
 * Add support export JSON, copy as JSON
 * Improved open anything: add placeholder
 * Many other bugs fixed, improved performance and stability
-This is the latest release before big update, stay tuned 😁
+
+`This is the latest release before big update, stay tuned 😁`
 
 ## Build 54
 #### Release date: 14 Jul 2017
