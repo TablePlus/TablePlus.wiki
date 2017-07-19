@@ -5,6 +5,7 @@
 #### Changelogs:
 
 * Add support export JSON, copy as JSON
+* Add support document type, now you can open tableplus from file with SQL extension
 * Using default browser instead of Safari when open web link
 * Improved open anything: add placeholder
 * Many other bugs fixed, improved performance and stability
