@@ -4,6 +4,7 @@ TablePlus is free and will be free forever but the free version has some limitat
 2. Users can't open more than 2 tabs.
 3. Users can't use cloud-based service.
 4. Users can't change the app theme.
+5. Users can't access plugin features (up-coming)
 
 With TablePlus License, you can get access to all features and can update to the latest version for free. If you consider purchasing a license, here are the steps:
 
