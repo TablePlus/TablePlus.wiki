@@ -1,4 +1,4 @@
-I listed some APIs of TablePlus Plugin for people want to play with it. Before official release, the APIs may changes (We are buiding the website to host the documents and blog).
+I listed some APIs of TablePlus Plugin for people want to play with it. Before official release, the APIs maybe changed (We are buiding the website to host the documents and blog).
 
 ## 1. Example template
 
