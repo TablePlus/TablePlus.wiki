@@ -56,10 +56,10 @@ Instance methods
   func getRows(_ offset: Int, _ limit: Int, _ callback:([RowData]) -> Void)
 
   // add a new row to table
-  func addEmptyRow(_ value: [String: Any]) -> RowDataProtocolExport?
+  func addEmptyRow(_ value: [String: Any]) -> RowData?
 
   // Add to insert listing
-  func addToInsert(_ row: RowDataProtocolExport)
+  func addToInsert(_ row: RowData)
 ```
 
 ## 4. RowData
