@@ -4,9 +4,9 @@ I listed some APIs of TablePlus Plugin for people want to play with it. Before o
 
 Please checkout [DummiesData](https://github.com/TablePlus/DummiesData)
 
-## 2. `context`.
+## 2. context
 
-The context is a variable passed from TablePlus, it holds data of workspace.
+The `context` is a variable passed from TablePlus, it holds data of workspace.
 
 Instance methods
 ```
@@ -43,9 +43,9 @@ Instance methods
   // Show alert
   func alert(_ title: String, _ content: String)
 ```
-## 3. `Table`.
+## 3. Table
 
-The Table is class represent Table data in Workspace
+The `Table` is class represent Table data in Workspace
 
 Instance methods
 ```
@@ -64,7 +64,7 @@ Instance methods
 
 ## 4. RowData
 
-The RowData class is class represent RowData data in Table
+The `RowData` class is class represent RowData data in Table
 
 Instance methods
 
@@ -92,4 +92,3 @@ Instance methods
 ```
 
 For more detail about `how to write and install a plugin` please checkout [DummiesData](https://github.com/TablePlus/DummiesData)
-We will build a website with documents when release Plugin official.
