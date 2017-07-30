@@ -1,9 +1,10 @@
 I listed some APIs of TablePlus Plugin for people want to play with it. Before official release, the APIs may changes (We are buiding the website to host the documents and blog).
 
-1. [Example template](https://github.com/TablePlus/DummiesData)
-This is example about TablePlus plugin.
+## 1. Example template
 
-2. `context`.
+Please checkout [DummiesData](https://github.com/TablePlus/DummiesData)
+
+## 2. `context`.
 
 The context is a variable passed from TablePlus, it holds data of workspace.
 
@@ -42,7 +43,7 @@ Instance methods
   // Show alert
   func alert(_ title: String, _ content: String)
 ```
-3. `Table`.
+## 3. `Table`.
 
 The Table is class represent Table data in Workspace
 
@@ -61,7 +62,7 @@ Instance methods
   func addToInsert(_ row: RowDataProtocolExport)
 ```
 
-4. RowData
+## 4. RowData
 
 The RowData class is class represent RowData data in Table
 
