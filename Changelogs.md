@@ -8,17 +8,16 @@ New Features:
 
 * Plugin: TablePlus now supports plugins, you can write your plugin with JavaScript.
 * Added: close tab by middle mouse button.
-* Added: gesture close left/right siderbar by moving mouse.
+* Added: gesture close left/right sidebar by moving mouse.
 * Redesign: structure/index tab.
 * Redesign: database listing dropdown.
 * Added: sound when lock database.
 * Added: sort database listing by alphabet.
 * Added: setting to show scrollbar in SQL Query.
-* Remove reload/log button.
+* Remove reload/log buttons.
 
 Bug fixes:
 
-* Fixed: not expand SQL Query Tab by default.
 * Fixed: crash when get database listing.
 * Fixed: empty statement in preview SQL.
 * Fixed: crash when indent very large input text.
