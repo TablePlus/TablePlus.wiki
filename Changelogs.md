@@ -7,6 +7,7 @@
 New Features:
 
 * Plugin: TablePlus now supports plugins, you can write your plugin with JavaScript.
+* Added: query execution time.
 * Added: close tab by middle mouse button.
 * Added: gesture close left/right sidebar by moving mouse.
 * Redesign: structure/index tab.
