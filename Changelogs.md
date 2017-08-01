@@ -1,5 +1,14 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 57 [HotFix]
+#### Release date: 1 Aug 2017
+#### Changelogs:
+
+Changes:
+* Fixed: value not set when insert new row data.
+* Improved: UI in SQL Query.
+* Official release MySQL.
+
 ## Build 56 [Big update]
 #### Release date: 31 Jul 2017
 #### Changelogs:
