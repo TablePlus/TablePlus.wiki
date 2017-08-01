@@ -4,7 +4,6 @@
 #### Release date: 1 Aug 2017
 #### Changelogs:
 
-Changes:
 * Fixed: value not set when insert new row data.
 * Improved: UI in SQL Query.
 * Official release MySQL.
