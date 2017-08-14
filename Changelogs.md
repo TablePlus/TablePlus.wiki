@@ -7,6 +7,8 @@
 - Fixed bug crash when generate alter table statements.
 - Fixed bug can't select public schema in empty database.
 - Fixed bug case sensitive when search table and column name in left and right sider bars.
+- Fixed bug can't connect to database over ssh in some case.
+- Added error popup in create connection screen.
 - Added support Microsoft SQL Server.
 - Added feature close tab by middle mouse on tabview.
 - Added feature open tab by middle mouse on left sider bar.
