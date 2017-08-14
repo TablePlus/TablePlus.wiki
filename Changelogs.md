@@ -12,10 +12,6 @@
 - Added feature open tab by middle mouse on left sider bar.
 - Added support run selected statement in SQL Query: command + shift + E.
 
-* Fixed: value not set when insert new row data.
-* Improved: UI in SQL Query.
-* Official release MySQL.
-
 ## Build 57 [HotFix]
 #### Release date: 1 Aug 2017
 #### Changelogs:
