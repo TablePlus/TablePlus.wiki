@@ -1,5 +1,21 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 58 - Improvements
+#### Release date: 12 Aug 2017
+#### Changelogs:
+
+- Fixed bug crash when generate alter table statements.
+- Fixed bug can't select public schema in empty database.
+- Fixed bug case sensitive when search table and column name in left and right sider bars.
+- Added support Microsoft SQL Server.
+- Added feature close tab by middle mouse on tabview.
+- Added feature open tab by middle mouse on left sider bar.
+- Added support run selected statement in SQL Query: command + shift + E.
+
+* Fixed: value not set when insert new row data.
+* Improved: UI in SQL Query.
+* Official release MySQL.
+
 ## Build 57 [HotFix]
 #### Release date: 1 Aug 2017
 #### Changelogs:
