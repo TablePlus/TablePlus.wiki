@@ -1,5 +1,27 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+
+## Build 59
+#### Release date: 24 Aug 2017
+#### Changelogs:
+
+📌 Added recovery password function.
+📌 Added Query Progress Bar.
+📌 Added menu copy/paste in SQL Query Editor.
+📌 Added menu copy row as CSV/JSON in SQL Query result.
+📌 Auto disable buttons next/previous on paging section.
+📌 Added "local" environment in connection tag.
+📌 Added result suggestion in Open Anything Popup.
+📌 Supports switch database in Open Anything Popup.
+📌 Supports copy multi rows in table/query result.
+📌 Redesign export data UI.
+🐞 Fixed glitch when open SQL Query.
+🐞 Fixed crash when close SQL Query.
+🐞 Fixed syntax error when truncate MySQL tables.
+🐞 Fixed bug query filter.
+And many other bugs was fixed.
+👉🏻 Update now 😁😁
+
 ## Build 58 - Improvements
 #### Release date: 12 Aug 2017
 #### Changelogs:
