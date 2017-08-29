@@ -11,7 +11,7 @@
 - Added menu copy/paste rows in table data. Now you can copy/paste rows to create new row.
 - Added menu copy field.
 - Support main menu: copy, paste, cut, delete rows.
-- Changed shortcut keys switch tab `command + arrows` => `command + [` and `command + ]`
+- Changed shortcut keys switch tab `command + arrows` => `command + [ or ]`
 - Increased default size of column date time.
 - Fixed bug crash when query return error.
 - Fixed bug can not save server port.
