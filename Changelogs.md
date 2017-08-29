@@ -6,8 +6,9 @@
 
 - Added link to tables by foreign keys.
 - Added feature switch tabs by `command + numbers`.
-- Added new shortcut keys execute `command + return` and execute selected `command + shift + return`
-- Added menu copy/paste rows in table data. Now you can copy and paste rows to create new row.
+- Added new shortcut keys execute statements `command + return` 
+- Added new shortcut keys execute selected statements `command + shift + return`
+- Added menu copy/paste rows in table data. Now you can copy/paste rows to create new row.
 - Added menu copy field.
 - Support main menu: copy, paste, cut, delete rows.
 - Changed shortcut keys switch tab `command + arrows` => `command + [` and `command + ]`
