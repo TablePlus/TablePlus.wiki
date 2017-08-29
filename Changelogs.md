@@ -1,5 +1,21 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 60
+#### Release date: 29 Aug 2017
+#### Changelogs:
+
+- Added link to tables by foreign keys.
+- Added feature switch tabs by `command + numbers`.
+- Added new shortcut keys execute `command + return` and execute selected `command + shift + return`
+- Added menu copy/paste rows in table data. Now you can copy and paste rows to create new row.
+- Added menu copy field.
+- Support main menu: copy, paste, cut, delete rows.
+- Changed shortcut keys switch tab `command + arrows` => `command + [` and `command + ]`
+- Increased default size of column date time.
+- Fixed bug crash when query return error.
+- Fixed bug can not save server port.
+- Fixed bug can not set value of new column/index. 
+And many other bugs was fixed. This is the latest build before migrate to Swift 4.0
 
 ## Build 59
 #### Release date: 24 Aug 2017
