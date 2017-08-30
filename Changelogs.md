@@ -9,7 +9,7 @@
 - Added new shortcut key execute statements `command + return` 
 - Added new shortcut key execute selected statements `command + shift + return`
 - Added menu copy/paste rows in table data. Copy/paste rows to create new row.
-- Added menu copy field.
+- Added menu copy cell.
 - Support main menu: copy, paste, cut, delete rows.
 - Changed shortcut key switch tab `command + arrows` => `command + [ or ]`
 - Increased default size of column date time.
