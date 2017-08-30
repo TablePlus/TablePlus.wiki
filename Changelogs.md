@@ -16,7 +16,7 @@
 - Fixed bug crash when query return error.
 - Fixed bug can not save server port.
 - Fixed bug can not set value of new column/index. 
-And many other bugs was fixed.
+And many other bugs were fixed.
 
 ## Build 59
 #### Release date: 24 Aug 2017
