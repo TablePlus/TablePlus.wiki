@@ -4,14 +4,14 @@
 #### Release date: 7 Sep 2017
 #### Changelogs:
 
-- Pressed Space to toggle selected row detail.
-- Supported open SQL Query in Open Anything.
-- Added shortcut key: command + e, command + return => open SQL Query.
-- Added feature: middle mouse click on SQL Query icon to open new SQL Query Tab.
+- Press `Space` to toggle selected `Row Detail`.
+- Supported open `SQL Query` in `Open Anything` window.
+- Added shortcut key: `command + e`, `command + return` to open `SQL Query`.
+- Added feature: middle mouse click on `SQL Query icon` to open new `SQL Query tab`.
 - Update layout: move table view setting to preferences, new icon set.
 - [SQL Server] Support query Binary type
 - [SQL Server] Handle update/delete row of table without primary key.
-- Redesign status bar: MonoSpace font + cancel query.
+- Redesign status bar: MonoSpace Font + Cancel query.
 - Added feature open Quick Look by middle mouse.
 - Auto reconnect when connection failed.
 - [PostgreSQL] Added support connect without password.
