@@ -1,5 +1,26 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 61
+#### Release date: 7 Sep 2017
+#### Changelogs:
+
+- Pressed Space to toggle selected row detail.
+- Supported open SQL Query in Open Anything.
+- Added shortcut key: command + e, command + return => open SQL Query.
+- Added feature: middle mouse click on SQL Query icon to open new SQL Query Tab.
+- Update layout: move table view setting to preferences, new icon set.
+- [SQL Server] Support query Binary type
+- [SQL Server] Handle update/delete row of table without primary key.
+- Redesign status bar: MonoSpace font + cancel query.
+- Added feature open Quick Look by middle mouse.
+- Auto reconnect when connection failed.
+- [PostgreSQL] Added support connect without password.
+- [MySQL] Added support connect via socket.
+- Added SQLite Driver.
+- Fixed layout bug in feedback box.
+- Fixed MySQL performance issues.
+- Bug fixes and performance improvements
+
 ## Build 60
 #### Release date: 29 Aug 2017
 #### Changelogs:
