@@ -24,6 +24,7 @@
 | ⌘ + click | Open item in new tab | Workspace |
 | Middle mouse click on Items | Open item in new tab | Workspace |
 | Middle mouse click on Cell | Open quick look | Table Data |
+| Space | Toggle row detail when row selected | Table Data |
 | ⌥ + click on field | Open Quick edit Menu | Workspace - Table Data |
 | Tab | Move focus while editing | Workspace - Table Data |
 
