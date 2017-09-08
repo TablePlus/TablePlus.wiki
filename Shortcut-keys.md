@@ -5,9 +5,12 @@
 | ⌘ + Q | Quit app | Global |
 | ⌘ + S | Commit the changes | Workspace |
 | ⌘ + T | Open a new tab | Workspace |
+| ⌘ + L | Open plugin manager | Workspace |
+| ⌘ + . | Run custom script  | Workspace |
 | ⌘ + R | Reload workspace | Workspace |
-| ⌘ + Left Arrow | Navigate to left tab | Workspace |
-| ⌘ + Right Arrow | Navigate to right tab | Workspace |
+| ⌘ + [ | Navigate to left tab | Workspace |
+| ⌘ + ] | Navigate to right tab | Workspace |
+| ⌘ + Number | Navigate to number tab | Workspace |
 | ⌘ + D | Switch database | Workspace |
 | ⌘ + I or ⌃ + I | Indent selected SQL Code | Workspace - SQL Tab, SQL Viewer |
 | ⌘ + E | Execute SQL Code | Workspace - SQL Tab |
@@ -17,6 +20,10 @@
 | ⌘ + Z | Undo | Workspace |
 | ⌘ + ⇧ + Z | Redo | Workspace |
 | ⌘ + P | Open anything | Workspace |
+| ⌘ + E | Open SQL Query | Workspace |
+| ⌘ + click | Open item in new tab | Workspace |
+| Middle mouse click on Items | Open item in new tab | Workspace |
+| Middle mouse click on Cell | Open quick look | Table Data |
 | ⌥ + click on field | Open Quick edit Menu | Workspace - Table Data |
 | Tab | Move focus while editing | Workspace - Table Data |
 
