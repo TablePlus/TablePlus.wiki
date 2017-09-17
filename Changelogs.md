@@ -12,7 +12,7 @@
 - Temporary disable auto suggestion.
 - Added SQLite document type: now you can double click on SQLite file to open.
 - Changed font of Ruler in SQL Query to Mono Space font. 
-- Correct parsing syntax for character `#` and `\`.
+- Correct parsing syntax for characters: `#` and `\`.
 - Fixed bug wrong format when import/export data.
 - Fixed bug can't drop current database.
 - Fixed crash application when execute query with big text.
