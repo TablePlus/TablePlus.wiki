@@ -8,8 +8,8 @@
 - Added support import CSV.
 - TablePlus will show progress when execute queries in SQL Query.
 - SQL Query now can load large queries (up to 50 millions characters due to Apple limit).
-- Temporary disable highlight syntax when SQL Query has more than 20000 characters.
-- Temporary disable auto suggestion.
+- Temporary disable highlight syntax when SQL Query has more than 20000 characters. (The limit will be remove in the future).
+- Temporary disable auto suggestion. (will be replaced with a better popup).
 - Added SQLite document type: now you can double click on SQLite file to open.
 - Changed font of Ruler in SQL Query to Mono Space font. 
 - Correct parsing syntax for characters: `#` and `\`.
