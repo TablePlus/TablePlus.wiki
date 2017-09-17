@@ -1,6 +1,6 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
-## Build 62
+## Build 62 - Improvements
 #### Release date: 17 Sep 2017
 #### Changelogs:
 
