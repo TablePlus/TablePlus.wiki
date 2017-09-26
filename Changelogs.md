@@ -1,5 +1,19 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 63 - Favorite and History
+#### Release date: 26 Sep 2017
+#### Changelogs:
+
+- Added status bar for SQL Editor: line, column, position.
+- Added History and Favorite.
+- Added shortcut key for resize text size in SQL Query: `command -` and `command +`.
+- Added feature `return on error` when execute multiple queries.
+- Limit 100 result tabs to prevent crash when using split results feature.
+- Split queries now faster 1000 times. 
+- Bold font for table header view.
+- Increase height of tab size.
+- Many bugs were fixed and general performance improvements.
+
 ## Build 62 - Improvements
 #### Release date: 17 Sep 2017
 #### Changelogs:
