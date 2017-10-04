@@ -8,6 +8,7 @@
 - Support delete row by delete button on full layout keyboard.
 - [PostgreSQL] Fixed bug report wrong error position in SQL Query.
 - Fixed bug not reload row detail after commit data.
+- General performance improvements.
 
 ## Build 63 - Favorite and History
 #### Release date: 26 Sep 2017
