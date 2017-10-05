@@ -4,7 +4,7 @@
 #### Release date: 04 Oct 2017
 #### Changelogs:
 
-- Added auto completion feature.
+- Added `auto complete` feature.
 - Support delete row by delete button on full layout keyboard.
 - [PostgreSQL] Fixed bug report wrong error position in SQL Query.
 - Fixed bug not reload row detail after commit data.
