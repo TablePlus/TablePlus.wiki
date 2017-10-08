@@ -1,5 +1,15 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 65 - Bugs fixes
+#### Release date: 08 Oct 2017
+#### Changelogs:
+
+- Fixed bug welcome screen/workspace screen not always remember size.
+- Fixed bug crash when close workspace.
+- Fixed bug memory leak when close SQL Editor/SQL Viewer.
+- Auto focus TextView when open SQL Query.
+- Fixed bug case sensitive in auto completion popup.
+
 ## Build 64 - Auto completion
 #### Release date: 04 Oct 2017
 #### Changelogs:
