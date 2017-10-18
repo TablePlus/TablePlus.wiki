@@ -1,5 +1,19 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 66 - New features, bug fixes.
+#### Release date: 18 Oct 2017
+#### Changelogs:
+
+- Added table history.
+- Added warning level on safe mode.
+- Added export table progress indicator.
+- Allow switch tab by command + number while editing SQL Query.
+- [PostgreSQL] Fixed memory leak when export table.
+- Fixed bug delete key stop working in SQL Query.
+- Fixed bug conflict keychain with Pocket App.
+- Fixed bug require 2 click in right sidebar.
+- Fixed bug not reset sidebar after delete row.
+
 ## Build 65 - Bugs fixes
 #### Release date: 08 Oct 2017
 #### Changelogs:
