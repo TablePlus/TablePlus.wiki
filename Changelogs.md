@@ -2,6 +2,7 @@
 
 ## Build 66 - New features, bug fixes.
 #### Release date: 18 Oct 2017
+#### Note: please re-login in this update.
 #### Changelogs:
 
 - Added table history.
