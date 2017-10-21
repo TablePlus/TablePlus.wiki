@@ -2,6 +2,8 @@ TablePlus is free and will be free forever but the free version has some limitat
 
 1. Users can't create more than 4 connections.
 2. Users can't open more than 2 tabs.
+2. Users can't open more than 1 window.
+2. Users can't save more than 3 favorites.
 3. Users can't use cloud-based service.
 4. Users can't change the app theme.
 5. Users can't access plugin features (up-coming)
@@ -10,7 +12,7 @@ With TablePlus License, you can get access to all features and can update to the
 
 ## 1. Signup/Login
  
-Click on Cloud on the Welcome screen and register an account (skip if you already have an account) or login with existing account. Currently, TablePlus supports login via Github, Bitbucket, Google and Email.
+Click on Cloud on the Welcome screen and register an account (skip if you already have an account) or login with existing account. TablePlus supports login via Github, Bitbucket, Google and Email.
 
 `Noted: if you already purchased a license, you should register account with the purchased email or continue with Google, Github, Bitbucket liked with that email. The license will be activated automatic on your new account.`
 
