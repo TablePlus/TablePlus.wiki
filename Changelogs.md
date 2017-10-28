@@ -8,7 +8,7 @@
 - Group history by date
 - Added new loading background and new workspace background
 - Updated PostgreSQL 10 driver, MySQL 5.7.20 and SQLite 3.21.0
-- Added auto suggestion field table field name in SQL Query
+- Added auto suggestion table field name in SQL Query
 - Not allow to open table when it's being created.
 
 #### Bugfixes:
