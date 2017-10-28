@@ -1,5 +1,25 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 67 - New features, bug fixes.
+#### Release date: 28 Oct 2017
+#### Changelogs:
+
+#### Features:
+- Group history by date
+- Added new loading background and new workspace background
+- Updated PostgreSQL 10 driver, MySQL 5.7.20 and SQLite 3.21.0
+- Added auto suggestion field table field name in SQL Query
+- Not allow to open table when it's being created.
+
+#### Bugfixes:
+- Fixed bug export result
+- Fixed bug can not re-order connection group
+- Fixed bug random crash when app become active
+- Fixed bug re-connect twice while switching database
+- Fixed bug edit colors are not affect in alternating view mode
+- Fixed bug insert rows by CSV with JSON field
+- Fixed bug undo not work correctly in SQL Query
+
 ## Build 66 - New features, bug fixes.
 #### Release date: 18 Oct 2017
 #### Note: please re-login in this update.
