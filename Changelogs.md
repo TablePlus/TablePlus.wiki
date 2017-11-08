@@ -9,7 +9,7 @@
 - Fixed random crash when render data cell <- important update.
 - Improved performance and stability.
 
-## Build 68 -  New features, bug fixes.
+## Build 68 -  Improvements, bug fixes.
 #### Release date: 04 Nov 2017
 #### Changelogs:
 
