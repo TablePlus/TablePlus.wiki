@@ -25,7 +25,7 @@ After signing in, you will see the upgrade button. Click on the button to go to 
 
 ## 3. Make an order
 
-Fill in the info and click Preview your Order. The license will be associated with your email address. No license key is needed. If you want to change the licensed email in the future, please email your request to support@tableplus.io.
+Fill in the info and click Preview your Order. The license will be associated with your email address. No license key is needed. If you want to change the licensed email in the future, please email your request to duchuykun@gmail.com.
 
 ![Order-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/order.png "Order screen")
 
