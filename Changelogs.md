@@ -1,5 +1,25 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 69 - bug fixes.
+#### Release date: 08 Nov 2017
+#### Changelogs:
+
+- Added support materialized view.
+- Added support bytea data type.
+- Fixed random crash when render data cell <- important update.
+- Improved performance and stability.
+
+## Build 68 - bug fixes.
+#### Release date: 04 Nov 2017
+#### Changelogs:
+
+- Search part of word (Fuzzy matching + recently matching): SQL Query, Open Anything.
+- Fixed bug lost all connections. <- very important
+- Fixed bug ordering in history tab (if the ordering is still wrong, please clear the history).
+- Fixed layout issue on OS X 10.13.
+- Performance and Stability Improvement. <- very important
+
+
 ## Build 67 - New features, bug fixes.
 #### Release date: 28 Oct 2017
 #### Changelogs:
