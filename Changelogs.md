@@ -1,6 +1,6 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
-## Build 69 - bug fixes.
+## Build 69 - New features, bug fixes.
 #### Release date: 08 Nov 2017
 #### Changelogs:
 
@@ -9,7 +9,7 @@
 - Fixed random crash when render data cell <- important update.
 - Improved performance and stability.
 
-## Build 68 - bug fixes.
+## Build 68 -  New features, bug fixes.
 #### Release date: 04 Nov 2017
 #### Changelogs:
 
