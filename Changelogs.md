@@ -1,5 +1,17 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 70 - New features, bug fixes.
+#### Release date: 15 Nov 2017
+#### Changelogs:
+
+- Added split pane in SQL Query feature.
+- Added auto highlight query under cursor.
+- [MySQL] Fixed escape characters bug.
+- [PostgreSQL] Fixed bug can't set now() as default value.
+- Improved general menu.
+- Fixed a lot of other bugs and stability improved.
+
+
 ## Build 69 - New features, bug fixes.
 #### Release date: 08 Nov 2017
 #### Changelogs:
