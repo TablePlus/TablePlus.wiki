@@ -6,6 +6,8 @@
 
 - Added split pane in SQL Query feature.
 - Added auto highlight query under cursor.
+- Changed hotkey: `Switch database` cmd+shift+d.
+- Added hotkey: `split pane` cmd+d.
 - [MySQL] Fixed escape characters bug.
 - [PostgreSQL] Fixed bug can't set now() as default value.
 - Improved general menu.
