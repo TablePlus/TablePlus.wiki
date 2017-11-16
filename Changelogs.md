@@ -1,5 +1,12 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 71 - bug fixes.
+#### Release date: 16 Nov 2017
+#### Changelogs:
+
+- Fixed crash bug on OSX 10.11.
+- Fixed bug not show database listing when click on database button.
+
 ## Build 70 - New features, bug fixes.
 #### Release date: 15 Nov 2017
 #### Changelogs:
