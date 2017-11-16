@@ -4,6 +4,7 @@
 #### Release date: 16 Nov 2017
 #### Changelogs:
 
+- Fixed bug data not show correctly when result contains fields with the same name.
 - Fixed crash bug on OSX 10.11.
 - Fixed bug not show database listing when click on database button.
 
