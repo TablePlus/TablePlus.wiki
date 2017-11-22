@@ -1,5 +1,17 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 72 - Dark mode.
+#### Release date: 22 Nov 2017
+#### Changelogs:
+
+- Supported Full-dark mode
+- Added empty state for all screens
+- Show tab title in the end of status bar
+- Support emoji in MySQL
+- Fixed all issue with undo in SQL Query
+- Improved support bytea
+- Improved stability and performance
+
 ## Build 71 - bug fixes.
 #### Release date: 16 Nov 2017
 #### Changelogs:
