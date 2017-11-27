@@ -1,5 +1,19 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 73 - An Awesome SQL Editor
+#### Release date: 27 Nov 2017
+#### Changelogs:
+
+- Supported detect identifiers in SQL Statement.
+- Supported suggest tables in schema.
+- Supported sugegst columns of table define by alias.
+- Press Esc to toggle auto completion.
+- Unique `recently opened` items by connection+database pair [119](https://github.com/TablePlus/TablePlus/issues/119).
+- Boundary word by dot when: option + move left/right, option + delete and double mouse click [118](https://github.com/TablePlus/TablePlus/issues/118).
+- Tuning dark theme colors.
+- Show change logs in update popup.
+- No more crash since build 72 😎
+
 ## Build 72 - Dark mode.
 #### Release date: 22 Nov 2017
 #### Changelogs:
@@ -8,7 +22,7 @@
 - Added empty state for all screens
 - Show tab title in the end of status bar
 - Support emoji in MySQL
-- Fixed all issue with undo in SQL Query
+- Fixed all undo issues in SQL Query
 - Improved support bytea
 - Improved stability and performance
 
