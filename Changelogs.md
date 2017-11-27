@@ -1,6 +1,6 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
-## Build 73 - An Awesome SQL Editor
+## Build 73 - An awesome SQL Editor
 #### Release date: 27 Nov 2017
 #### Changelogs:
 
