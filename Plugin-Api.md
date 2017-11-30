@@ -46,9 +46,6 @@ Instance methods
   // Selected rows
   func selectedRows() -> [RowDataProtocolExport]
 
-  // Clicked column
-  func clickedColumnName() -> String?
-
   // Open URL in default browser
   func openURL(_ url: String)
 ```
