@@ -23,25 +23,34 @@ Instance methods
   func discard()
 
   // Get list of all tables
-  func tables() -> [Table]
+  func tables() -> [TableExport]
 
   // Get the crrent tables
-  func selectedTable() -> Table?
+  func selectedTable() -> TableExport?
 
   // Get present rows
-  func presentedRows() -> [RowData]
+  func presentedRows() -> [RowDataProtocolExport]
 
   // Execute a SQL command
-  func execute(_ query: String, _ callback: ((Result) -> Void)?)
-
-  // Render a HTML page
-  func renderHTML(_ html: String)
-
-  // Bundle path
-  func bundlePath() -> String?
+  func execute(_ query: String, _ callback: JSValue)
 
   // Show alert
   func alert(_ title: String, _ content: String)
+
+  // Clicked row
+  func clickedRow() -> RowDataProtocolExport?
+
+  // Clicked row value
+  func clickedRowValue() -> String?
+
+  // Selected rows
+  func selectedRows() -> [RowDataProtocolExport]
+
+  // Clicked column
+  func clickedColumnName() -> String?
+
+  // Open URL in default browser
+  func openURL(_ url: String)
 ```
 ## 3. Table
 
@@ -69,7 +78,7 @@ The `RowData` class is class represent RowData data in Table
 Instance methods
 
 ```
-  // Get raw data
+ // Get raw data
   func raw(_ name: String) -> String?
 
   // Get edited value
@@ -81,14 +90,11 @@ Instance methods
   // is field modified
   func isModified(_ name: String) -> Int
 
-  // is field default
-  func isDefault(_ name: String) -> Int
-
   // update field
   func update(_ name: String, _ value: String?)
 
   // set default for field
-  func setDefault(_ name: String, _ isDefault: Int)
+  func setConstant(_ name: String, _ constant: String)
 ```
 
 For more detail about `how to write and install a plugin` please checkout [DummiesData](https://github.com/TablePlus/DummiesData)
