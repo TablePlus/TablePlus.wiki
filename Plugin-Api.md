@@ -2,7 +2,7 @@ I listed some APIs of TablePlus Plugin for people want to play with it. Before o
 
 ## 1. Example template
 
-Please checkout [DummiesData](https://github.com/TablePlus/DummiesData)
+Please checkout [OpenURL](https://github.com/TablePlus/OpenURL)
 
 ## 2. context
 
@@ -97,4 +97,4 @@ Instance methods
   func setConstant(_ name: String, _ constant: String)
 ```
 
-For more detail about `how to write and install a plugin` please checkout [DummiesData](https://github.com/TablePlus/DummiesData)
+For more detail about `how to write and install a plugin` please checkout [OpenURL](https://github.com/TablePlus/OpenURL)
