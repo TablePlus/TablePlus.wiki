@@ -4,14 +4,14 @@
 #### Release date: 3 Dec 2017
 #### Changelogs:
         
-- Supported edit row in SQL Query Result: [](https://github.com/TablePlus/TablePlus/issues/120)issue 120.
-- Added auto suggestion in database filter: [](https://github.com/TablePlus/TablePlus/issues/122)issue 122.
-- Fixed theme issues: [](https://github.com/TablePlus/TablePlus/issues/121)issue 121.
-- Support plugin feature, you can write plugin with pure Javascript: [](https://github.com/TablePlus/OpenURL)Example OpenURL plugin.
+- Supported edit row in SQL Query Result: [issue 120](https://github.com/TablePlus/TablePlus/issues/120).
+- Added auto suggestion in database filter: [issue 122](https://github.com/TablePlus/TablePlus/issues/122).
+- Fixed theme issues: [issue 121](https://github.com/TablePlus/TablePlus/issues/121).
+- Support plugin feature, you can write plugin with pure Javascript: [Example OpenURL plugin](https://github.com/TablePlus/OpenURL).
 - Number  of rows returned now unique per connection.
 - Tab name now have two fonts: italic (tab can be replaced when open new item) and normal font. This behaviour is similar with Sublime Text.
 - Added a yellow popup when close braces/brackets/parentheses in SQL Query.
-- Added support auto indent new line in SQL Query: [](https://github.com/TablePlus/TablePlus/issues/123)issue 123.
+- Added support auto indent new line in SQL Query: [issue 123](https://github.com/TablePlus/TablePlus/issues/123).
 - Added Redis driver, but still under development.
 - Fixed a crash bug when move word boundary by dot (hold option).          
 - Fixed a bug SQL Query execute button was not enabled after execute statement contains only tabs.
