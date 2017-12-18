@@ -1,4 +1,19 @@
 #### Download latest version: [latest build](https://tableplus.io/)
+
+## Build 77 - New features
+#### Release date: 17 Dec 2017
+        
+- [PostgreSQL] Supported partial index.
+- Supported rename tab (right click on the tab and rename it).
+- The added notification system, TablePlus will notify you when your query was completed (in case you have a long run query).
+- Added button show all workspaces. Now you can switch between opened workspaces easier.
+- Supported change status color, you can change the status color in new/update connection popup.
+- TablePlus can self-move to the Applications folder.
+- Fixed bug TablePlus doesn't update detail pane when changing table selection by arrow keys.
+- Fixed bug Apple layout (some segment control was cut off the edges).
+- Right alignment for number-type and split moment data type into 2 lines.
+- Corrected SQL Query status when executing long run queries in multiple tabs.
+
 ## Build 76 - Bug fixes
 #### Release date: 12 Dec 2017
 
@@ -10,7 +25,7 @@
         
 - Support navigate to referenced table by multiple foreign keys
 - Improved detect statement under the cursor.
-- Allow selecting multiple items on left panel.
+- Allow selecting multiple items on the left panel.
 - Changed default table content column width.
 - Perfect pixels fixes.
 - Supported uglify SQL Query.
@@ -30,13 +45,13 @@
 - Supported edit row in SQL Query Result: [issue 120](https://github.com/TablePlus/TablePlus/issues/120).
 - Added auto-suggestion in database filter: [issue 122](https://github.com/TablePlus/TablePlus/issues/122).
 - Fixed theme issues: [issue 121](https://github.com/TablePlus/TablePlus/issues/121).
-- Supported plugin feature, you can write plugin with pure Javascript: [Example OpenURL plugin](https://github.com/TablePlus/OpenURL).
+- Supported plugin feature, you can write a plugin with pure Javascript: [Example OpenURL plugin](https://github.com/TablePlus/OpenURL).
 - The number of rows returned now unique per connection.
-- Tab name now have two fonts: italic (tab can be replaced when open new item) and normal font. This behaviour is similar with Sublime Text.
+- Tab name now has two fonts: italic (tab can be replaced when open new item) and normal font. This behaviour is similar with Sublime Text.
 - Added a yellow popup when close braces/brackets/parentheses in SQL Query.
 - Added support auto indent new line in SQL Query: [issue 123](https://github.com/TablePlus/TablePlus/issues/123).
 - Added Redis driver, but still under development.
-- Fixed a crash bug when move word boundary by dot (hold option).          
+- Fixed a crash bug when moving word boundary by a dot (hold option).          
 - Fixed a bug SQL Query execute button was not enabled after execute statement contains only tabs.
 - General performance improved.
 
@@ -93,15 +108,15 @@
 #### Changelogs:
 
 - Added support materialized view.
-- Added support bytea data type.
-- Fixed random crash when render data cell <- important update.
+- Added support byte data type.
+- Fixed random crash when rendering data cell <- important update.
 - Improved performance and stability.
 
 ## Build 68 -  Improvements, bug fixes.
 #### Release date: 04 Nov 2017
 #### Changelogs:
 
-- Search part of word (Fuzzy matching + recently matching): SQL Query, Open Anything.
+- Search part of the word (Fuzzy matching + recently matching): SQL Query, Open Anything.
 - Fixed bug lost all connections. <- very important
 - Fixed bug ordering in history tab (if the ordering is still wrong, please clear the history).
 - Fixed layout issue on OS X 10.13.
