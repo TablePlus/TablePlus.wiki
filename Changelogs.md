@@ -1,14 +1,37 @@
 #### Download latest version: [latest build](https://tableplus.io/)
+## Build 76 - Bug fixes
+#### Release date: 12 Dec 2017
 
+- Fixed Apple auto layout bugs.
+- Fixed bug recently opened not was updated.
+        
+## Build 75 - Improved support foreign keys
+#### Release date: 11 Dec 2017
+        
+- Support navigate to referenced table by multiple foreign keys
+- Improved detect statement under the cursor.
+- Allow selecting multiple items on left panel.
+- Changed default table content column width.
+- Perfect pixels fixes.
+- Supported uglify SQL Query.
+- Auto-suggestion for schema name.
+- TablePlus now will confirm you before exit if there are uncommitted changes.
+- Supported add/delete foreign key in the table structure.
+- Fixed bug auto-suggestion in MS SQL.
+- Fixed crash bug render in the background.
+- Fixed bug indent SQL by right click menu.
+- Fixed bug show wrong error location.
+- Performance improved.          
+        
 ## Build 74 - Improvements
 #### Release date: 3 Dec 2017
 #### Changelogs:
         
 - Supported edit row in SQL Query Result: [issue 120](https://github.com/TablePlus/TablePlus/issues/120).
-- Added auto suggestion in database filter: [issue 122](https://github.com/TablePlus/TablePlus/issues/122).
+- Added auto-suggestion in database filter: [issue 122](https://github.com/TablePlus/TablePlus/issues/122).
 - Fixed theme issues: [issue 121](https://github.com/TablePlus/TablePlus/issues/121).
-- Support plugin feature, you can write plugin with pure Javascript: [Example OpenURL plugin](https://github.com/TablePlus/OpenURL).
-- Number  of rows returned now unique per connection.
+- Supported plugin feature, you can write plugin with pure Javascript: [Example OpenURL plugin](https://github.com/TablePlus/OpenURL).
+- The number of rows returned now unique per connection.
 - Tab name now have two fonts: italic (tab can be replaced when open new item) and normal font. This behaviour is similar with Sublime Text.
 - Added a yellow popup when close braces/brackets/parentheses in SQL Query.
 - Added support auto indent new line in SQL Query: [issue 123](https://github.com/TablePlus/TablePlus/issues/123).
@@ -22,9 +45,9 @@
 #### Changelogs:
 
 - Supported detect identifiers in SQL Statement.
-- Supported suggest tables in schema.
-- Supported sugegst columns of table define by alias.
-- Press Esc to toggle auto completion.
+- Supported suggest tables in the schema.
+- Supported suggest columns of table define by alias.
+- Press Esc to toggle auto-completion.
 - Unique `recently opened` items by connection+database pair [119](https://github.com/TablePlus/TablePlus/issues/119).
 - Boundary word by dot when: option + move left/right, option + delete and double mouse click [118](https://github.com/TablePlus/TablePlus/issues/118).
 - Tuning dark theme colors.
