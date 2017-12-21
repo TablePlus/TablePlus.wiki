@@ -5,13 +5,13 @@
         
 - [PostgreSQL] Supported partial index.
 - Supported rename tab (right click on the tab and rename it).
-- The added notification system, TablePlus will notify you when your query was completed (in case you have a long run query).
+- Added notification system, TablePlus will notify you when your query was completed (in case you have a long run query).
 - Added button show all workspaces. Now you can switch between opened workspaces easier.
 - Supported change status color, you can change the status color in new/update connection popup.
-- TablePlus can self-move to the Applications folder.
+- TablePlus can self-move to Applications folder.
 - Fixed bug TablePlus doesn't update detail pane when changing table selection by arrow keys.
 - Fixed bug Apple layout (some segment control was cut off the edges).
-- Right alignment for number-type and split moment data type into 2 lines.
+- Right aligment for number and split moment data type into 2 lines.
 - Corrected SQL Query status when executing long run queries in multiple tabs.
 
 ## Build 76 - Bug fixes
