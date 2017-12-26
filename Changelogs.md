@@ -1,5 +1,33 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 79 -  Remove limitations
+#### Release date: 26 Dec 2017
+
+- Removed limitations on free version: connection, favorite.
+- Increased limitation on free version: 2 windows, 3 plugins.
+- Replace text in control commit/preview/discard by icons.
+- Added shortcut key for add new row/column, index: command + option + I.
+- Left alignment for float number.
+- Double click on title bar should maximum window size.
+- Supported edit cell data in quick look popup.
+- Added delete cascade in the menu. Hold shift/option when delete to trigger delete cascade and restart identify.
+- Fixed potential crash.
+
+## Build 78 - TLS Update
+#### Release date: 21 Dec 2017
+
+- [PostgreSQL] Supported custom TLS.
+- [MySQL] Supported connect using custom SSL key file.
+- Supported add an empty row when double click on the tablespace.
+- [MySQL] Supported edit data in SQL Query result.
+- Fixed a crash bug when rendering plugin's menu.
+- TablePlus now remembers lasted opened schema unique by database name.
+- [MySQL] Fixed a bug export rows.
+- Allow sorting rows in memory (sort SQL Query result, table structure, table index).
+- Fixed a bug workspace changed to default database after clicking on the dock icon.
+- Fixed a bug can't edit data in a cell in some cases.
+- And many perfect pixels were fixed.
+
 ## Build 77 - New features
 #### Release date: 17 Dec 2017
         
