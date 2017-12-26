@@ -4,7 +4,7 @@
 #### Release date: 26 Dec 2017
 
 - Removed limitations on free version: connection, favorite.
-- Increased limitation on free version: 2 windows, 3 plugins.
+- Increased limitations on free version: 2 windows, 3 plugins.
 - Replace text in control commit/preview/discard by icons.
 - Added shortcut key for add new row/column, index: command + option + I.
 - Left alignment for float number.
