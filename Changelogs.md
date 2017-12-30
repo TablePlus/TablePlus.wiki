@@ -1,5 +1,17 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 80 -  Remove limitations
+#### Release date: 26 Dec 2017
+
+- Click on the status on workspace to change status color.
+- Optimized performance while loading a table with billions of rows.
+- Fixed a bug: can't create a unique index.
+- Fixed a bug: missing some foreign keys.
+- Fixed a bug: ordered wrong compound primary keys.
+- Fixed a bug show wrong table index in the right panel.
+- Fixed a bug crash while creating an index.
+- potential crash fixes.
+
 ## Build 79 -  Remove limitations
 #### Release date: 26 Dec 2017
 
