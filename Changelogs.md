@@ -10,7 +10,7 @@
 - Fixed a bug: ordered wrong compound primary keys.
 - Fixed a bug show wrong table index in the right panel.
 - Fixed a bug crash while creating an index.
-- potential crash fixes.
+- Potential crash fixes.
 
 ## Build 79 -  Remove limitations
 #### Release date: 26 Dec 2017
