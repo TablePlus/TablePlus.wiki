@@ -1,7 +1,7 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
 ## Build 80 -  Remove limitations
-#### Release date: 26 Dec 2017
+#### Release date: 30 Dec 2017
 
 - Click on the status on workspace to change status color.
 - Optimized performance while loading a table with billions of rows.
