@@ -1,5 +1,15 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 81 - Supported Function
+#### Release date: 7 Jan 2018
+
+- TablePlus remembers all pane divider.
+- Supported create/update views.
+- Supported highlight syntax for PostgreSQL function.
+- Double click on Driver to create new connection.
+- Fixed double render count rows in table data.
+- Improved Stability.
+
 ## Build 80 -  Remove limitations
 #### Release date: 30 Dec 2017
 
