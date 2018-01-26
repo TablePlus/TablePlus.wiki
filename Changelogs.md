@@ -13,7 +13,6 @@
 - Show hidden folder while adding ssh key.
 - A lot of minor bugs were fixed.
         
-
 ## Build 81 - Supported Function
 #### Release date: 7 Jan 2018
 
