@@ -3,7 +3,7 @@
 ## Build 82 - UI updated, bugs fixes
 #### Release date: 14 Jan 2018
         
-- App option keeps connections alive in preferences.
+- Added an option keeps connections alive in preferences.
 - New preferences UI.
 - New account UI.
 - Press tab to auto-complete.
