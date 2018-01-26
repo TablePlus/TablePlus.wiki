@@ -1,5 +1,19 @@
 #### Download latest version: [latest build](https://tableplus.io/)
 
+## Build 82 - UI updated, bugs fixes
+#### Release date: 14 Jan 2018
+        
+- App option keeps connections alive in preferences.
+- New preferences UI.
+- New account UI.
+- Press tab to auto-complete.
+- [PostgreSQL] fixed a bug: export table rows.
+- Removed the limitation group for the free version.
+- TablePlus now remembers item section states.
+- Show hidden folder while adding ssh key.
+- A lot of minor bugs were fixed.
+        
+
 ## Build 81 - Supported Function
 #### Release date: 7 Jan 2018
 
