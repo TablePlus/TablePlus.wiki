@@ -12,7 +12,7 @@
 | ⌘ + ] | Navigate to right tab | Workspace |
 | ⌘ + Number | Navigate to number tab | Workspace |
 | ⌘ + K | Switch database | Workspace |
-| ⌘ + ⇧ + K | Switch database | Workspace |
+| ⌘ + ⇧ + K | Switch Connection | Workspace |
 | ⌘ + I or ⌃ + I | Indent selected SQL Code | Workspace - SQL Tab, SQL Viewer |
 | ⌘ + E | Execute SQL Code | Workspace - SQL Tab |
 | ⌘ + O | Open file SQL | Workspace - SQL Tab |
