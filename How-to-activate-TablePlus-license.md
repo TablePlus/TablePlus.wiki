@@ -42,4 +42,4 @@ Restart the app and you can access the full features of TablePlus.
 
 #### [Getting started with TablePlus](https://github.com/TablePlus/TablePlus/wiki/Getting-started)
 
-If you have any question or want to discuss discount for team, please send an email to huy@tableplus.io
+If you have any question or want to discuss discount for team, please send an email to huy@tableplusapp.com
