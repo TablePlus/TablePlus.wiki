@@ -1,12 +1,9 @@
 TablePlus is free and will be free forever but the free version has some limitations:
 
-1. Users can't create more than 4 connections.
-2. Users can't open more than 2 tabs.
-2. Users can't open more than 1 window.
-2. Users can't save more than 3 favorites.
-3. Users can't use cloud-based service.
-4. Users can't change the app theme.
-5. Users can't access plugin features (up-coming)
+1. Users can't open more than 2 tabs.
+2. Users can't open more than 2 window.
+3. Users can't change the app theme.
+4. Users can't install more than 3 plugins.
 
 With TablePlus License, you can get access to all features and can update to the latest version for free. If you consider purchasing a license, here are the steps:
 
@@ -40,6 +37,8 @@ Currently we only accept payment via Paypal. Paypal is one of greatest platform 
 Restart the app and you can access the full features of TablePlus.
 
 ![Happy-screen](https://github.com/TablePlus/TablePlus/blob/master/Resources/happy.png "Happy screen")
+
+`Noted: if you already purchased a license, you should register account with the purchased email or continue with Google, Github, Bitbucket linked with that email. The license will be activated automatic on your new account.`
 
 #### [Getting started with TablePlus](https://github.com/TablePlus/TablePlus/wiki/Getting-started)
 
