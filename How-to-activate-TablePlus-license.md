@@ -1,1 +1,1 @@
-Moved to TablePlus's blog: https://tableplus.io/blog/2017/01/how-to-activate-tableplus-license.html
+Moved to TablePlus's blog: https://tableplus.io/blog/2018/01/how-to-activate-tableplus-license.html
